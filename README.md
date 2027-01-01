@@ -14,6 +14,13 @@
 ![NextJS](https://img.shields.io/badge/nextjs-white?style=flat&logo=next)
 ![Typescript](https://img.shields.io/badge/typescript-black?style=flat&logo=typescript)
 ![Python](https://img.shields.io/badge/python-gray?style=flat&logo=python)
+![Spring Boot](https://img.shields.io/badge/spring_boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![C#](https://img.shields.io/badge/c%23-239120?style=flat&logo=csharp&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/apache_kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 ---
 
