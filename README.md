@@ -1,12 +1,14 @@
 # Hi, I'm Randy Steven
 
 **Backend Engineer (Go)** · Building reliable, event-driven backend services and payment workflows.  
-こんにちは！Based in Indonesia and preparing for Backend Engineer opportunities in Japan.
+Halo, 你好, こんにちは！Based in Indonesia and preparing for Backend Engineer opportunities in Japan.
 
 ## About me
 I'm a hobbyist who likes exploring technology and art, with an interest in game development—hopefully, I can publish my own game someday. I love learning languages, especially Japanese (日本語) and Chinese (中文). My favorite programming languages are Go (Golang) and Java, ironically because of their contradiction: Go is simple, while Java is complex.
 
 私はテクノロジーやアートを探求することを趣味としており、ゲーム開発にも関心があります。いつか自分で作ったゲームを公開できたらと考えています。また、言語を学ぶことも大好きで、特に日本語と中国語に興味があります。プログラミング言語ではGo（Golang）とJavaを好んでいますが、それは皮肉にも、Goがシンプルであるのに対しJavaは複雑であるという、両者の対照的な性質によるものです。
+
+我是一位热衷于探索科技与艺术的爱好者，对游戏开发也颇感兴趣——希望有朝一日能发布属于自己的游戏。我热爱语言学习，尤其是日语和中文。我最喜欢的编程语言是 Go (Golang) 和 Java；说来有趣，我喜欢它们恰恰是因为它们截然不同：Go 简洁明了，而 Java 则复杂严谨。
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Randy%20Steven-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/randy-steven-a41a76192/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-randysteven.github.io-111827?style=flat&logo=github)](https://randysteven.github.io/)
