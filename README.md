@@ -6,6 +6,15 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Randy%20Steven-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/randy-steven-a41a76192/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-randysteven.github.io-111827?style=flat&logo=github)](https://randysteven.github.io/)
 
+![Golang](https://img.shields.io/badge/golang-cyan?style=flat&logo=go)
+![Javascript](https://img.shields.io/badge/javascript-yellow?style=flat&logo=javascript)
+![Java](https://img.shields.io/badge/java-red?style=flat&logo=java)
+![Kotlin](https://img.shields.io/badge/kotlin-purple?style=flat&logo=kotlin)
+![React](https://img.shields.io/badge/react-gray?style=flat&logo=react)
+![NextJS](https://img.shields.io/badge/nextjs-white?style=flat&logo=next)
+![Typescript](https://img.shields.io/badge/typescript-black?style=flat&logo=typescript)
+![Python](https://img.shields.io/badge/python-gray?style=flat&logo=python)
+
 ---
 
 ### Core Stack
